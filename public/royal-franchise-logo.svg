@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="55" viewBox="0 0 200 55" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="55" fill="#FFD700" rx="8"/>
+  
+  <!-- Main text "ROYAL FRANCHISE" -->
+  <text x="10" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#000">ROYAL</text>
+  <text x="10" y="40" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#000">FRANCHISE</text>
+  
+  <!-- Arrow/Crown element -->
+  <polygon points="60,5 75,15 90,5 85,20 95,30 75,25 55,30 65,20" fill="#000" opacity="0.8"/>
+  
+  <!-- Subtitle -->
+  <text x="10" y="50" font-family="Arial, sans-serif" font-size="8" fill="#333">Your Business Partner</text>
+</svg>

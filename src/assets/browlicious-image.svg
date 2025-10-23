@@ -1,0 +1,6 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#E056FD"/>
+  <circle cx="200" cy="150" r="80" fill="white" opacity="0.9"/>
+  <text x="200" y="160" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#E056FD" text-anchor="middle">BL</text>
+  <text x="200" y="220" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle">Browlicious</text>
+</svg>

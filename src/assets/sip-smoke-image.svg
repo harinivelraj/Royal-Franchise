@@ -1,0 +1,6 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#8B5A3C"/>
+  <circle cx="200" cy="150" r="80" fill="white" opacity="0.9"/>
+  <text x="200" y="160" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#8B5A3C" text-anchor="middle">S&amp;S</text>
+  <text x="200" y="220" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle">Sip &amp; Smoke</text>
+</svg>
